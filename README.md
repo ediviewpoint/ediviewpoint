@@ -24,7 +24,7 @@ También: [Tipo de cambio ElitePC](https://github.com/ediviewpoint/tipo-cambio-e
 - Flujos de negocio: productos, stock, pedidos y cotizaciones.
 - Organización del código, documentación y pruebas automatizadas.
 
-Uso herramientas de IA como apoyo durante el desarrollo y continúo fortaleciendo los fundamentos detrás de cada proyecto. Las tecnologías listadas describen el trabajo de este portafolio y mi proceso de aprendizaje.
+Trabajo con herramientas de IA como apoyo para el prototipado, la documentación y la revisión de código.
 
 ## Contacto
 
