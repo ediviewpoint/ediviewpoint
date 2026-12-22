@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="Métricas reales del portafolio de edikun">
+  <defs>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes barGrow {
+      0% { transform: scaleX(0.15); }
+      50% { transform: scaleX(1); }
+      100% { transform: scaleX(0.15); }
+    }
+    .pulse-bar { animation: barGrow 5s ease-in-out infinite; }
+    .b1 { transform-origin: 24px 104px; animation-delay: 0s; }
+    .b2 { transform-origin: 326px 104px; animation-delay: 0.6s; }
+    .b3 { transform-origin: 628px 104px; animation-delay: 1.2s; }
+    .b4 { transform-origin: 930px 104px; animation-delay: 1.8s; }
+  </style>
+
+  <!-- Card 1 -->
+  <rect x="4" y="8" width="286" height="116" rx="14" fill="#0b1224" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="24" y="34" class="mono" font-size="11" font-weight="700" fill="#38bdf8">SUITE BOLIVIA V2.0</text>
+  <text x="24" y="72" class="sans" font-size="34" font-weight="800" fill="#f8fafc">7 Sistemas</text>
+  <text x="24" y="94" class="sans" font-size="12" fill="#94a3b8">ERP / CRM independientes por sector</text>
+  <rect x="24" y="106" width="246" height="4" rx="2" fill="#1e293b"/>
+  <rect class="pulse-bar b1" x="24" y="106" width="246" height="4" rx="2" fill="url(#barCyan)"/>
+
+  <!-- Card 2 -->
+  <rect x="306" y="8" width="286" height="116" rx="14" fill="#0b1224" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="326" y="34" class="mono" font-size="11" font-weight="700" fill="#34d399">TESTS DE SEGURIDAD &amp; FLUJO</text>
+  <text x="326" y="72" class="sans" font-size="34" font-weight="800" fill="#f8fafc">54 / 54</text>
+  <text x="326" y="94" class="sans" font-size="12" fill="#94a3b8">Pytest OWASP L2 + TypeScript verde</text>
+  <rect x="326" y="106" width="246" height="4" rx="2" fill="#1e293b"/>
+  <rect class="pulse-bar b2" x="326" y="106" width="246" height="4" rx="2" fill="url(#barEmerald)"/>
+
+  <!-- Card 3 -->
+  <rect x="608" y="8" width="286" height="116" rx="14" fill="#0b1224" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="628" y="34" class="mono" font-size="11" font-weight="700" fill="#fbbf24">EVIDENCIA VISUAL REAL</text>
+  <text x="628" y="72" class="sans" font-size="34" font-weight="800" fill="#f8fafc">35 Capturas</text>
+  <text x="628" y="94" class="sans" font-size="12" fill="#94a3b8">Pantallas en vivo 1440×900 (.webp)</text>
+  <rect x="628" y="106" width="246" height="4" rx="2" fill="#1e293b"/>
+  <rect class="pulse-bar b3" x="628" y="106" width="246" height="4" rx="2" fill="url(#barAmber)"/>
+
+  <!-- Card 4 -->
+  <rect x="910" y="8" width="286" height="116" rx="14" fill="#0b1224" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="930" y="34" class="mono" font-size="11" font-weight="700" fill="#a78bfa">PORTAFOLIO ACTIVO</text>
+  <text x="930" y="72" class="sans" font-size="34" font-weight="800" fill="#f8fafc">12 Apps Web</text>
+  <text x="930" y="94" class="sans" font-size="12" fill="#94a3b8">7 ERP/CRM + 5 Proyectos &amp; Vercel</text>
+  <rect x="930" y="106" width="246" height="4" rx="2" fill="#1e293b"/>
+  <rect class="pulse-bar b4" x="930" y="106" width="246" height="4" rx="2" fill="url(#barViolet)"/>
+</svg>
