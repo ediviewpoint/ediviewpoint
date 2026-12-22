@@ -15,11 +15,24 @@ Busco una oportunidad **junior o de pasantía en desarrollo web**, donde pueda s
 | [Tienda de impresoras](https://github.com/ediviewpoint/tienda-impresoras) | Catálogo, carrito, pedidos y administración de productos. | Next.js · TypeScript · Prisma · PostgreSQL |
 | [DentalCare Pro](https://github.com/ediviewpoint/consultoriodental) | Agenda, pacientes, odontograma, presupuestos y cobros para un consultorio dental. | React · Vite · JavaScript · Supabase |
 
+### Sistemas de gestión por sector
+
+Tres prototipos completos con datos ficticios, hechos con **Next.js, TypeScript, FastAPI y PostgreSQL**. Los envíos de mensajes, las llamadas y los cobros están simulados.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/ediviewpoint/lexflow-legal-ai-os"><img src="https://raw.githubusercontent.com/ediviewpoint/lexflow-legal-ai-os/main/docs/screenshots/home.webp" alt="Panel de LexFlow"></a><br><a href="https://github.com/ediviewpoint/lexflow-legal-ai-os"><b>LexFlow</b></a><br><sub>Despachos de abogados: expedientes, plazos y facturación.</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/ediviewpoint/ironpulse-gym-ai-os"><img src="https://raw.githubusercontent.com/ediviewpoint/ironpulse-gym-ai-os/main/docs/screenshots/home.webp" alt="Panel de IronPulse"></a><br><a href="https://github.com/ediviewpoint/ironpulse-gym-ai-os"><b>IronPulse</b></a><br><sub>Gimnasios: acceso QR, clases y riesgo de abandono.</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/ediviewpoint/mesa360-gastro-ai-os"><img src="https://raw.githubusercontent.com/ediviewpoint/mesa360-gastro-ai-os/main/docs/screenshots/home.webp" alt="Panel de Mesa360"></a><br><a href="https://github.com/ediviewpoint/mesa360-gastro-ai-os"><b>Mesa360</b></a><br><sub>Restaurantes: mesas, comandas, cocina e inventario.</sub></td>
+</tr>
+</table>
+
 También: [Tipo de cambio ElitePC](https://github.com/ediviewpoint/tipo-cambio-elitepc-), una integración web que consulta una fuente pública, guarda el dato y lo expone mediante una API.
 
 ## En qué estoy trabajando
 
 - Interfaces con **HTML, CSS, JavaScript, TypeScript, React y Next.js**.
+- API con **Python y FastAPI**.
 - Integración de datos con **PostgreSQL, Supabase y ORM**.
 - Flujos de negocio: productos, stock, pedidos y cotizaciones.
 - Organización del código, documentación y pruebas automatizadas.
