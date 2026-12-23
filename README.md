@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="assets/metrics-strip.svg" alt="7 Sistemas ERP+IA, 35 módulos operativos, 179 pruebas automáticas, 10 apps en vivo" width="100%" />
+<img src="assets/metrics-strip.svg" alt="7 Sistemas ERP+IA, 35 módulos operativos, 280 pruebas automáticas, 10 apps en vivo" width="100%" />
 
 # Edikun Merlos (`@ediviewpoint`)
 ### Full-Stack Developer &amp; AI Systems Engineer · Software a Medida en Bolivia
@@ -37,13 +37,13 @@
 
 | # | Sistema | Módulos Operativos &amp; Enfoque Bolivia | Demo en Vivo | Código |
 | :-: | :--- | :--- | :---: | :---: |
-| **01** | **⚖️ LexBolivia** | Plazos con feriados de Bolivia, expedientes, firma con código y honorarios | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/lexbolivia) | [Repo](https://github.com/ediviewpoint/erp-abogados-bolivia) |
-| **02** | **🏋️ AndeFit** | Ingreso con QR y aforo, membresías, clases con lista de espera y aviso de abandono | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/andefit) | [Repo](https://github.com/ediviewpoint/erp-gimnasio-bolivia) |
-| **03** | **🍽️ Sabor360** | Pedidos, pantalla de cocina, mesas, inventario por receta y carta digital | [**▶ Abrir POS**](https://edikun-portfolio.cloud.run/demo/sabor360) | [Repo](https://github.com/ediviewpoint/erp-restaurante-bolivia) |
-| **04** | **🏢 UrbanCore** | Venta, alquiler y anticrético, compradores, visitas y comisiones | [**▶ Abrir CRM**](https://edikun-portfolio.cloud.run/demo/urbancore) | [Repo](https://github.com/ediviewpoint/crm-inmobiliaria-bolivia) |
-| **05** | **✨ AuraMed** | Agenda con lista de espera, historia clínica con mapa del rostro y lotes | [**▶ Abrir EHR**](https://edikun-portfolio.cloud.run/demo/auramed) | [Repo](https://github.com/ediviewpoint/erp-clinica-estetica-bolivia) |
-| **06** | **🦷 DentaBol** | Odontograma de 32 piezas, agenda por sillón y planes en cuotas | [**▶ Abrir PMS**](https://edikun-portfolio.cloud.run/demo/dentabol) | [Repo](https://github.com/ediviewpoint/erp-clinica-dental-bolivia) |
-| **07** | **🔧 TorqueBol** | Órdenes por etapa, presupuesto en Bs y dólares con aprobación parcial y repuestos | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/torquebol) | [Repo](https://github.com/ediviewpoint/erp-taller-mecanico-bolivia) |
+| **01** | **⚖️ LexBolivia** | Plazos con feriados de Bolivia, expedientes, firma con código y horas por facturar | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/lexbolivia) | [Repo](https://github.com/ediviewpoint/erp-abogados-bolivia) |
+| **02** | **🏋️ AndeFit** | Ingreso con QR y aforo, membresías, clases con lista de espera y horas pico | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/andefit) | [Repo](https://github.com/ediviewpoint/erp-gimnasio-bolivia) |
+| **03** | **🍽️ Sabor360** | Pedidos, pantalla de cocina, mesas, inventario por receta y ganancia por plato | [**▶ Abrir POS**](https://edikun-portfolio.cloud.run/demo/sabor360) | [Repo](https://github.com/ediviewpoint/erp-restaurante-bolivia) |
+| **04** | **🏢 UrbanCore** | Venta, alquiler y anticrético, compradores, visitas y precios comparados por zona | [**▶ Abrir CRM**](https://edikun-portfolio.cloud.run/demo/urbancore) | [Repo](https://github.com/ediviewpoint/crm-inmobiliaria-bolivia) |
+| **05** | **✨ AuraMed** | Agenda con lista de espera, historia clínica con mapa del rostro y próximas sesiones | [**▶ Abrir EHR**](https://edikun-portfolio.cloud.run/demo/auramed) | [Repo](https://github.com/ediviewpoint/erp-clinica-estetica-bolivia) |
+| **06** | **🦷 DentaBol** | Odontograma de 32 piezas, agenda por sillón y planes en cuotas desde los hallazgos | [**▶ Abrir PMS**](https://edikun-portfolio.cloud.run/demo/dentabol) | [Repo](https://github.com/ediviewpoint/erp-clinica-dental-bolivia) |
+| **07** | **🔧 TorqueBol** | Órdenes por etapa, presupuesto en Bs y dólares con aprobación parcial y próximos servicios | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/torquebol) | [Repo](https://github.com/ediviewpoint/erp-taller-mecanico-bolivia) |
 
 > Son proyectos de demostración con datos ficticios. WhatsApp, cobros QR y facturas del SIAT están simulados.
 
