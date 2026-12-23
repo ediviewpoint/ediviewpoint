@@ -17,7 +17,7 @@
 </p>
 
 [![Portafolio Interactivo](https://img.shields.io/badge/▶_PORTAFOLIO_EN_VIVO-7_ERPs_Multi--Módulo-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://edikun-portfolio.cloud.run)
-[![Cotizador Bolivia](https://img.shields.io/badge/Cotizador_Bs./$us-Estimar_Proyecto-1d4ed8?style=for-the-badge&logo=calculator&logoColor=white)](https://edikun-portfolio.cloud.run/#cotizador)
+[![Cotizador Bolivia](https://img.shields.io/badge/Cotizador_Bs./$us-Estimar_Proyecto-1d4ed8?style=for-the-badge&logo=calculator&logoColor=white)](https://edikun-portfolio.cloud.run/#simulador-roi)
 [![Correo](https://img.shields.io/badge/ediluismerlosgutierrez%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ediluismerlosgutierrez@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%40ediviewpoint-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ediviewpoint?tab=repositories)
 
