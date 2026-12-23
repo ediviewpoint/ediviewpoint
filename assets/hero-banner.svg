@@ -106,11 +106,11 @@
       <text x="54" y="184" class="sans" font-size="18.5" font-weight="600" fill="#fcd34d">7 Sistemas ERP/CRM + IA para Bolivia (Bimonetario BOB/USD · SIAT)</text>
     </g>
     <g class="tag3">
-      <text x="54" y="184" class="sans" font-size="18.5" font-weight="600" fill="#6ee7b7">Ciberseguridad OWASP ASVS L2 · 2FA TOTP · AES-256 · Privacidad CPE</text>
+      <text x="54" y="184" class="sans" font-size="18.5" font-weight="600" fill="#6ee7b7">Seguridad · 2FA TOTP · AES-256 · Privacidad CPE</text>
     </g>
 
     <!-- Location & University line -->
-    <text x="54" y="218" class="sans" font-size="13.5" fill="#94a3b8">Ingeniería de Sistemas (UDABOL) · Santa Cruz de la Sierra, Bolivia · Apps reales para negocios</text>
+    <text x="54" y="218" class="sans" font-size="13.5" fill="#94a3b8">Ingeniería de Sistemas (UDABOL) · Santa Cruz de la Sierra, Bolivia · Apps para negocios</text>
 
     <!-- Crisp Tech Pills -->
     <g transform="translate(54, 246)">
@@ -130,7 +130,7 @@
       <text x="493" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#fbbf24">AI + n8n</text>
 
       <rect x="560" y="0" width="114" height="28" rx="7" fill="#0f172a" stroke="#10b981" stroke-opacity="0.5"/>
-      <text x="617" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#34d399">OWASP L2</text>
+      <text x="617" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#34d399">OWASP</text>
     </g>
 
     <!-- Right-side Floating Animated System Card (outer group locks coordinates, inner group animates Y) -->
@@ -150,7 +150,7 @@
       <text x="32" y="88" class="sans" font-size="10" fill="#94a3b8">7 Rubros · 35 Vistas</text>
 
       <rect x="192" y="54" width="144" height="44" rx="8" fill="#0f1c38" stroke="#10b981" stroke-opacity="0.55"/>
-      <text x="204" y="73" class="mono" font-size="10.5" font-weight="700" fill="#34d399">API OWASP L2</text>
+      <text x="204" y="73" class="mono" font-size="10.5" font-weight="700" fill="#34d399">API SEGURA</text>
       <text x="204" y="88" class="sans" font-size="10" fill="#94a3b8">2FA · AES-256 · RBAC</text>
 
       <line class="flow-line" x1="164" y1="76" x2="192" y2="76" stroke="#38bdf8" stroke-width="2"/>
@@ -172,7 +172,7 @@
       <circle cx="34" cy="202" r="3.5" fill="#10b981">
         <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
       </circle>
-      <text x="46" y="206" class="mono" font-size="10.5" fill="#cbd5e1">CI/CD Verde · 54/54 pytest · Docker Ready</text>
+      <text x="46" y="206" class="mono" font-size="10.5" fill="#cbd5e1">CI/CD Verde · 179 pruebas</text>
       </g>
     </g>
   </g>

@@ -6,13 +6,13 @@
 
 <br/>
 
-<img src="assets/metrics-strip.svg" alt="Métricas reales: 7 Sistemas ERP+IA, 35 módulos operativos, 54/54 tests, 10 apps en vivo" width="100%" />
+<img src="assets/metrics-strip.svg" alt="7 Sistemas ERP+IA, 35 módulos operativos, 179 pruebas automáticas, 10 apps en vivo" width="100%" />
 
 # Edikun Merlos (`@ediviewpoint`)
 ### Full-Stack Developer &amp; AI Systems Engineer · Software a Medida en Bolivia
 
 <p align="center">
-  <b>Ingeniería de software enfocada en velocidad, seguridad OWASP ASVS L2 y sistemas ERP/CRM reales que puedes operar en vivo antes de cotizar.</b><br>
+  <b>Ingeniería de software enfocada en velocidad, seguridad y sistemas ERP/CRM que puedes operar en vivo antes de cotizar.</b><br>
   Desarrollo de plataformas empresariales, POS/KDS en tiempo real, historias clínicas, facturación SIAT/QR Simple y automatizaciones con WhatsApp y Voz IA desde Santa Cruz de la Sierra para toda Bolivia.
 </p>
 
@@ -27,7 +27,7 @@
 
 ## Sobre mí &amp; Enfoque de Ingeniería (Bolivia)
 
-- **Perfil:** Estudiante de **Ingeniería de Sistemas en UDABOL** (Santa Cruz de la Sierra, Bolivia), especializado en desarrollo **Full-Stack + Automatización con IA + Ciberseguridad OWASP ASVS L2**.
+- **Perfil:** Estudiante de **Ingeniería de Sistemas en UDABOL** (Santa Cruz de la Sierra, Bolivia), especializado en desarrollo **Full-Stack + Automatización con IA + Ciberseguridad**.
 - **Filosofía:** **Cero prototipos vacíos** — en **[edikun-portfolio.cloud.run](https://edikun-portfolio.cloud.run)** puedes entrar a **7 sistemas ERP/CRM completos (35 módulos operativos)** con datos bolivianos precargados, motor bimonetario (`Bs.` / `$us`), facturación **SIAT/SIN**, pagos **QR Simple** y flujos IA sin necesidad de registro previo.
 - **Cobertura:** Base en **Santa Cruz de la Sierra** con trabajo remoto para **La Paz, Cochabamba, Tarija, Sucre** y equipos en toda Latinoamérica.
 
@@ -37,28 +37,30 @@
 
 | # | Sistema | Módulos Operativos &amp; Enfoque Bolivia | Demo en Vivo | Código |
 | :-: | :--- | :--- | :---: | :---: |
-| **01** | **⚖️ LexBolivia** | Expedientes Kanban SIREJ, calculadora de plazos hábiles BO, RAG cifrado, SIAT/QR y Captación con Voz IA | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/lexbolivia) | [Repo](https://github.com/ediviewpoint/erp-abogados-bolivia) |
-| **02** | **🏋️ AndeFit** | Modo Kiosco Torniquete QR en vivo, aforo multisede, clases, motor predictivo Churn AI, POS Tigo Money/SIAT | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/andefit) | [Repo](https://github.com/ediviewpoint/erp-gimnasio-bolivia) |
-| **03** | **🍽️ Sabor360** | Caja POS táctil (60/40), mapa de salón, Cocina KDS en vivo, escandallos, reseñas IA y cupones QR HMAC | [**▶ Abrir POS**](https://edikun-portfolio.cloud.run/demo/sabor360) | [Repo](https://github.com/ediviewpoint/erp-restaurante-bolivia) |
-| **04** | **🏢 UrbanCore** | Catálogo MLS (Venta/Alquiler/Anticrético `$us`/`Bs.`), Matching IA, Kanban Folio Real AES-256 y crédito vivienda | [**▶ Abrir CRM**](https://edikun-portfolio.cloud.run/demo/urbancore) | [Repo](https://github.com/ediviewpoint/crm-inmobiliaria-bolivia) |
-| **05** | **✨ AuraMed** | Agenda multi-recurso (cabina + láser), EHR Ley Nº 3131, slider Antes/Después cifrado, cascada lista de espera 20m y lotes | [**▶ Abrir EHR**](https://edikun-portfolio.cloud.run/demo/auramed) | [Repo](https://github.com/ediviewpoint/erp-clinica-estetica-bolivia) |
-| **06** | **🦷 DentaBol** | Odontograma FDI 32 piezas clicables, planes en cuotas + seguros BO, sala multi-sillón, lab protésico y Recall 6m Voz IA | [**▶ Abrir PMS**](https://edikun-portfolio.cloud.run/demo/dentabol) | [Repo](https://github.com/ediviewpoint/erp-clinica-dental-bolivia) |
-| **07** | **🔧 TorqueBol** | Recepción placa BO/RUAT, presupuesto híbrido (`$us` OEM + `Bs.` mano de obra) con aprobación parcial y Kanban Bahías OT | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/torquebol) | [Repo](https://github.com/ediviewpoint/erp-taller-mecanico-bolivia) |
+| **01** | **⚖️ LexBolivia** | Plazos con feriados de Bolivia, expedientes, firma con código y honorarios | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/lexbolivia) | [Repo](https://github.com/ediviewpoint/erp-abogados-bolivia) |
+| **02** | **🏋️ AndeFit** | Ingreso con QR y aforo, membresías, clases con lista de espera y aviso de abandono | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/andefit) | [Repo](https://github.com/ediviewpoint/erp-gimnasio-bolivia) |
+| **03** | **🍽️ Sabor360** | Pedidos, pantalla de cocina, mesas, inventario por receta y carta digital | [**▶ Abrir POS**](https://edikun-portfolio.cloud.run/demo/sabor360) | [Repo](https://github.com/ediviewpoint/erp-restaurante-bolivia) |
+| **04** | **🏢 UrbanCore** | Venta, alquiler y anticrético, compradores, visitas y comisiones | [**▶ Abrir CRM**](https://edikun-portfolio.cloud.run/demo/urbancore) | [Repo](https://github.com/ediviewpoint/crm-inmobiliaria-bolivia) |
+| **05** | **✨ AuraMed** | Agenda con lista de espera, historia clínica con mapa del rostro y lotes | [**▶ Abrir EHR**](https://edikun-portfolio.cloud.run/demo/auramed) | [Repo](https://github.com/ediviewpoint/erp-clinica-estetica-bolivia) |
+| **06** | **🦷 DentaBol** | Odontograma de 32 piezas, agenda por sillón y planes en cuotas | [**▶ Abrir PMS**](https://edikun-portfolio.cloud.run/demo/dentabol) | [Repo](https://github.com/ediviewpoint/erp-clinica-dental-bolivia) |
+| **07** | **🔧 TorqueBol** | Órdenes por etapa, presupuesto en Bs y dólares con aprobación parcial y repuestos | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/torquebol) | [Repo](https://github.com/ediviewpoint/erp-taller-mecanico-bolivia) |
+
+> Son proyectos de demostración con datos ficticios. WhatsApp, cobros QR y facturas del SIAT están simulados.
 
 <br/>
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://edikun-portfolio.cloud.run/demo/lexbolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-abogados-bolivia/main/docs/screenshots/home.webp" alt="LexBolivia ERP Jurídico"></a><br>
+<a href="https://github.com/ediviewpoint/erp-abogados-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-abogados-bolivia/main/docs/screenshots/deadlines.webp" alt="LexBolivia ERP Jurídico"></a><br>
 <b>⚖️ LexBolivia</b> · <a href="https://edikun-portfolio.cloud.run/demo/lexbolivia"><b>▶ Abrir en vivo</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="https://edikun-portfolio.cloud.run/demo/andefit"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-gimnasio-bolivia/main/docs/screenshots/home.webp" alt="AndeFit Gym OS"></a><br>
+<a href="https://github.com/ediviewpoint/erp-gimnasio-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-gimnasio-bolivia/main/docs/screenshots/checkin.webp" alt="AndeFit Gym OS"></a><br>
 <b>🏋️ AndeFit</b> · <a href="https://edikun-portfolio.cloud.run/demo/andefit"><b>▶ Abrir en vivo</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="https://edikun-portfolio.cloud.run/demo/sabor360"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-restaurante-bolivia/main/docs/screenshots/home.webp" alt="Sabor360 POS KDS"></a><br>
+<a href="https://github.com/ediviewpoint/erp-restaurante-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-restaurante-bolivia/main/docs/screenshots/pos.webp" alt="Sabor360 POS KDS"></a><br>
 <b>🍽️ Sabor360</b> · <a href="https://edikun-portfolio.cloud.run/demo/sabor360"><b>▶ Abrir en vivo</b></a>
 </td>
 </tr>
@@ -67,21 +69,21 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://edikun-portfolio.cloud.run/demo/urbancore"><img src="https://raw.githubusercontent.com/ediviewpoint/crm-inmobiliaria-bolivia/main/docs/screenshots/home.webp" alt="UrbanCore MLS"></a><br>
+<a href="https://github.com/ediviewpoint/crm-inmobiliaria-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/crm-inmobiliaria-bolivia/main/docs/screenshots/mls.webp" alt="UrbanCore MLS"></a><br>
 <b>🏢 UrbanCore</b> · <a href="https://edikun-portfolio.cloud.run/demo/urbancore"><b>▶ Abrir en vivo</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://edikun-portfolio.cloud.run/demo/auramed"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-clinica-estetica-bolivia/main/docs/screenshots/home.webp" alt="AuraMed EHR"></a><br>
+<a href="https://github.com/ediviewpoint/erp-clinica-estetica-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-clinica-estetica-bolivia/main/docs/screenshots/ehr.webp" alt="AuraMed EHR"></a><br>
 <b>✨ AuraMed</b> · <a href="https://edikun-portfolio.cloud.run/demo/auramed"><b>▶ Abrir en vivo</b></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://edikun-portfolio.cloud.run/demo/dentabol"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-clinica-dental-bolivia/main/docs/screenshots/home.webp" alt="DentaBol PMS"></a><br>
+<a href="https://github.com/ediviewpoint/erp-clinica-dental-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-clinica-dental-bolivia/main/docs/screenshots/odontogram.webp" alt="DentaBol PMS"></a><br>
 <b>🦷 DentaBol</b> · <a href="https://edikun-portfolio.cloud.run/demo/dentabol"><b>▶ Abrir en vivo</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://edikun-portfolio.cloud.run/demo/torquebol"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-taller-mecanico-bolivia/main/docs/screenshots/home.webp" alt="TorqueBol AutoShop"></a><br>
+<a href="https://github.com/ediviewpoint/erp-taller-mecanico-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-taller-mecanico-bolivia/main/docs/screenshots/workorders.webp" alt="TorqueBol AutoShop"></a><br>
 <b>🔧 TorqueBol</b> · <a href="https://edikun-portfolio.cloud.run/demo/torquebol"><b>▶ Abrir en vivo</b></a>
 </td>
 </tr>
@@ -94,7 +96,7 @@
 ## Arquitectura Estándar &amp; Stack Tecnológico
 
 <div align="center">
-<img src="assets/architecture-flow.svg" alt="Arquitectura Full-Stack Next.js 15, FastAPI OWASP L2, Motor IA n8n y PostgreSQL Bolivia" width="100%">
+<img src="assets/architecture-flow.svg" alt="Arquitectura Full-Stack Next.js 15, FastAPI, Motor IA n8n y PostgreSQL Bolivia" width="100%">
 </div>
 
 ### Frontend &amp; UI
@@ -117,7 +119,7 @@
 
 ### Seguridad, QA &amp; DevOps
 <p>
-  <img src="https://img.shields.io/badge/OWASP_ASVS_L2-0f172a?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ASVS L2" />
+  <img src="https://img.shields.io/badge/OWASP_como_guía-0f172a?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP como guía" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />

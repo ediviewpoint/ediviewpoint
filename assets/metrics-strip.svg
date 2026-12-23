@@ -43,17 +43,17 @@
 
   <!-- Card 2 -->
   <rect x="306" y="8" width="286" height="116" rx="14" fill="#0b1224" stroke="#1e293b" stroke-width="1.4"/>
-  <text x="326" y="34" class="mono" font-size="11" font-weight="700" fill="#34d399">TESTS DE SEGURIDAD &amp; FLUJO</text>
-  <text x="326" y="72" class="sans" font-size="34" font-weight="800" fill="#f8fafc">54 / 54</text>
-  <text x="326" y="94" class="sans" font-size="12" fill="#94a3b8">Pytest OWASP L2 + TypeScript verde</text>
+  <text x="326" y="34" class="mono" font-size="11" font-weight="700" fill="#34d399">PRUEBAS AUTOMÁTICAS</text>
+  <text x="326" y="72" class="sans" font-size="34" font-weight="800" fill="#f8fafc">179</text>
+  <text x="326" y="94" class="sans" font-size="12" fill="#94a3b8">Pytest en verde en los 7 sistemas</text>
   <rect x="326" y="106" width="246" height="4" rx="2" fill="#1e293b"/>
   <rect class="pulse-bar b2" x="326" y="106" width="246" height="4" rx="2" fill="url(#barEmerald)"/>
 
   <!-- Card 3 -->
   <rect x="608" y="8" width="286" height="116" rx="14" fill="#0b1224" stroke="#1e293b" stroke-width="1.4"/>
-  <text x="628" y="34" class="mono" font-size="11" font-weight="700" fill="#fbbf24">EVIDENCIA VISUAL REAL</text>
+  <text x="628" y="34" class="mono" font-size="11" font-weight="700" fill="#fbbf24">CAPTURAS</text>
   <text x="628" y="72" class="sans" font-size="34" font-weight="800" fill="#f8fafc">35 Capturas</text>
-  <text x="628" y="94" class="sans" font-size="12" fill="#94a3b8">Pantallas en vivo 1440×900 (.webp)</text>
+  <text x="628" y="94" class="sans" font-size="12" fill="#94a3b8">Escritorio y celular</text>
   <rect x="628" y="106" width="246" height="4" rx="2" fill="#1e293b"/>
   <rect class="pulse-bar b3" x="628" y="106" width="246" height="4" rx="2" fill="url(#barAmber)"/>
 
