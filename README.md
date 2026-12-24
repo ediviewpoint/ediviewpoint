@@ -1,14 +1,14 @@
 <div align="center">
 
 <a href="https://edikun-portfolio.cloud.run">
-  <img src="assets/hero-banner.svg" alt="Edikun Studio — Desarrollo de Software a Medida y 7 Sistemas ERP + IA en Bolivia" width="100%" />
+  <img src="assets/hero-banner.svg" alt="ediviewpoint — Desarrollo de Software a Medida y 7 Sistemas ERP + IA en Bolivia" width="100%" />
 </a>
 
 <br/>
 
 <img src="assets/metrics-strip.svg" alt="7 sistemas ERP + IA, 472 pruebas automáticas, 63 capturas y 12 aplicaciones web" width="100%" />
 
-# Edikun Merlos (`@ediviewpoint`)
+# ediviewpoint
 ### Full-Stack Developer &amp; AI Systems Engineer · Software a Medida en Bolivia
 
 <p align="center">
@@ -28,7 +28,7 @@
 ## Sobre mí &amp; Enfoque de Ingeniería (Bolivia)
 
 - **Perfil:** Estudiante de **Ingeniería de Sistemas en UDABOL** (Santa Cruz de la Sierra, Bolivia), especializado en desarrollo **Full-Stack + Automatización con IA + Ciberseguridad**.
-- **Filosofía:** **Cero prototipos vacíos** — en **[edikun-portfolio.cloud.run](https://edikun-portfolio.cloud.run)** puedes entrar a **7 sistemas ERP/CRM completos (35 módulos operativos)** con datos bolivianos precargados, motor bimonetario (`Bs.` / `$us`), facturación **SIAT/SIN**, pagos **QR Simple** y flujos IA sin necesidad de registro previo.
+- **Filosofía:** **Cero prototipos vacíos** — en **[mi portafolio en línea](https://edikun-portfolio.cloud.run)** puedes entrar a **7 sistemas ERP/CRM completos (35 módulos operativos)** con datos bolivianos precargados, motor bimonetario (`Bs.` / `$us`), facturación **SIAT/SIN**, pagos **QR Simple** y flujos IA sin necesidad de registro previo.
 - **Cobertura:** Base en **Santa Cruz de la Sierra** con trabajo remoto para **La Paz, Cochabamba, Tarija, Sucre** y equipos en toda Latinoamérica.
 
 ---
@@ -149,9 +149,9 @@
 
 ---
 
-## Conecta con Edikun
+## Contacto
 
-- **Portafolio Interactivo (7 ERPs en Vivo):** [https://edikun-portfolio.cloud.run](https://edikun-portfolio.cloud.run)
-- **Cotizador de Software en Bolivia (`Bs.` / `$us`):** [https://edikun-portfolio.cloud.run/#cotizador](https://edikun-portfolio.cloud.run/#cotizador)
+- **Portafolio Interactivo (7 ERPs en Vivo):** [Abrir portafolio](https://edikun-portfolio.cloud.run)
+- **Cotizador de Software en Bolivia (`Bs.` / `$us`):** [Abrir cotizador](https://edikun-portfolio.cloud.run/#cotizador)
 - **Correo directo:** [ediluismerlosgutierrez@gmail.com](mailto:ediluismerlosgutierrez@gmail.com)
 - **Ubicación:** Santa Cruz de la Sierra, Bolivia (Trabajo remoto nacional e internacional)
