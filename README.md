@@ -13,67 +13,67 @@ Estudio **Ingeniería de Sistemas en la UDABOL**, en Santa Cruz de la Sierra, y 
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/lexbolivia/dashboard"><img src="assets/sistemas/lexbolivia.webp" alt="LexBolivia, abrir el sistema" width="100%"></a>
 <p>Calcula plazos con los feriados de Bolivia, ordena los expedientes y muestra las horas trabajadas que nadie cobró.</p>
-<p><a href="https://ediviewpoint.github.io/lexbolivia/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/lexbolivia/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/lexbolivia/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/lexbolivia/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-lexbolivia">Ver video</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/andefit/dashboard"><img src="assets/sistemas/andefit.webp" alt="AndeFit, abrir el sistema" width="100%"></a>
 <p>Ingreso con carnet QR, clases con lista de espera, renovaciones y las horas en que el gimnasio se llena.</p>
-<p><a href="https://ediviewpoint.github.io/andefit/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/andefit/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/andefit/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/andefit/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-andefit">Ver video</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/sabor360/dashboard"><img src="assets/sistemas/sabor360.webp" alt="Sabor360, abrir el sistema" width="100%"></a>
 <p>Pedidos por mesa, pantalla de cocina, inventario que se descuenta por receta y ganancia de cada plato.</p>
-<p><a href="https://ediviewpoint.github.io/sabor360/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/sabor360/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/sabor360/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/sabor360/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-sabor360">Ver video</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/urbancore/dashboard"><img src="assets/sistemas/urbancore.webp" alt="UrbanCore, abrir el sistema" width="100%"></a>
 <p>Venta, alquiler y anticrético, visitas, ofertas en un tablero y cuánto se pagaría al mes por un crédito.</p>
-<p><a href="https://ediviewpoint.github.io/urbancore/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/urbancore/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/urbancore/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/urbancore/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-urbancore">Ver video</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/auramed/dashboard"><img src="assets/sistemas/auramed.webp" alt="AuraMed, abrir el sistema" width="100%"></a>
 <p>Agenda por especialista, cabina y equipo, historia clínica con mapa del rostro y paquetes de sesiones.</p>
-<p><a href="https://ediviewpoint.github.io/auramed/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/auramed/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/auramed/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/auramed/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-auramed">Ver video</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/dentabol/dashboard"><img src="assets/sistemas/dentabol.webp" alt="DentaBol, abrir el sistema" width="100%"></a>
 <p>Odontograma de 32 piezas, agenda por sillón, planes en cuotas y trabajos de laboratorio.</p>
-<p><a href="https://ediviewpoint.github.io/dentabol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/dentabol/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/dentabol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/dentabol/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-dentabol">Ver video</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/torquebol/dashboard"><img src="assets/sistemas/torquebol.webp" alt="TorqueBol, abrir el sistema" width="100%"></a>
 <p>Recepción con fotos, presupuestos en Bs y dólares que se aprueban por partes y órdenes en un tablero.</p>
-<p><a href="https://ediviewpoint.github.io/torquebol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/torquebol/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/torquebol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/torquebol/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-torquebol">Ver video</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/chaskibol/dashboard"><img src="assets/sistemas/chaskibol.webp" alt="ChaskiBol, abrir el sistema" width="100%"></a>
 <p>Guías con QR, precio por peso o tamaño, viajes que se cargan con el lector y entrega con código.</p>
-<p><a href="https://ediviewpoint.github.io/chaskibol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/chaskibol/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/chaskibol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/chaskibol/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-chaskibol">Ver video</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/cuentaclara/dashboard"><img src="assets/sistemas/cuentaclara.webp" alt="CuentaClara, abrir el sistema" width="100%"></a>
 <p>Vencimientos según el NIT, documentos que el cliente manda con una foto, igualas y declaraciones en un tablero.</p>
-<p><a href="https://ediviewpoint.github.io/cuentaclara/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/cuentaclara/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/cuentaclara/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/cuentaclara/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-cuentaclara">Ver video</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/kmcero/dashboard"><img src="assets/sistemas/kmcero.webp" alt="KmCero, abrir el sistema" width="100%"></a>
 <p>Autos en vitrina, cuotas al instante, pruebas de manejo y el auto usado en parte de pago.</p>
-<p><a href="https://ediviewpoint.github.io/kmcero/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/kmcero/">Soy cliente</a></p>
+<p><a href="https://ediviewpoint.github.io/kmcero/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/kmcero/">Soy cliente</a> · <a href="https://ediviewpoint.github.io/#ver-kmcero">Ver video</a></p>
 </td>
 </tr>
 </table>
 
 **Todos incluyen** caja diaria que se cierra contando billetes y monedas, ventas y recibos, gastos y ganancia del mes, precios en bolivianos y dólares, descargas en Excel, un perfil para cada puesto, varias sedes, modo oscuro y versión para celular.
 
-Son **167** pantallas y **783** pruebas automáticas.
+Son **167** pantallas y **803** pruebas automáticas.
 
 > Son proyectos de demostración con datos inventados. WhatsApp, los cobros QR y las facturas del SIAT están simulados.
 
