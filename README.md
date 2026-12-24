@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="assets/metrics-strip.svg" alt="7 Sistemas ERP+IA, 35 módulos operativos, 280 pruebas automáticas, 10 apps en vivo" width="100%" />
+<img src="assets/metrics-strip.svg" alt="7 sistemas ERP + IA, 472 pruebas automáticas, 63 capturas y 12 aplicaciones web" width="100%" />
 
 # Edikun Merlos (`@ediviewpoint`)
 ### Full-Stack Developer &amp; AI Systems Engineer · Software a Medida en Bolivia
@@ -37,15 +37,24 @@
 
 | # | Sistema | Módulos Operativos &amp; Enfoque Bolivia | Demo en Vivo | Código |
 | :-: | :--- | :--- | :---: | :---: |
-| **01** | **⚖️ LexBolivia** | Plazos con feriados de Bolivia, expedientes, firma con código y horas por facturar | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/lexbolivia) | [Repo](https://github.com/ediviewpoint/erp-abogados-bolivia) |
-| **02** | **🏋️ AndeFit** | Ingreso con QR y aforo, membresías, clases con lista de espera y horas pico | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/andefit) | [Repo](https://github.com/ediviewpoint/erp-gimnasio-bolivia) |
-| **03** | **🍽️ Sabor360** | Pedidos, pantalla de cocina, mesas, inventario por receta y ganancia por plato | [**▶ Abrir POS**](https://edikun-portfolio.cloud.run/demo/sabor360) | [Repo](https://github.com/ediviewpoint/erp-restaurante-bolivia) |
-| **04** | **🏢 UrbanCore** | Venta, alquiler y anticrético, compradores, visitas y precios comparados por zona | [**▶ Abrir CRM**](https://edikun-portfolio.cloud.run/demo/urbancore) | [Repo](https://github.com/ediviewpoint/crm-inmobiliaria-bolivia) |
-| **05** | **✨ AuraMed** | Agenda con lista de espera, historia clínica con mapa del rostro y próximas sesiones | [**▶ Abrir EHR**](https://edikun-portfolio.cloud.run/demo/auramed) | [Repo](https://github.com/ediviewpoint/erp-clinica-estetica-bolivia) |
-| **06** | **🦷 DentaBol** | Odontograma de 32 piezas, agenda por sillón y planes en cuotas desde los hallazgos | [**▶ Abrir PMS**](https://edikun-portfolio.cloud.run/demo/dentabol) | [Repo](https://github.com/ediviewpoint/erp-clinica-dental-bolivia) |
-| **07** | **🔧 TorqueBol** | Órdenes por etapa, presupuesto en Bs y dólares con aprobación parcial y próximos servicios | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/torquebol) | [Repo](https://github.com/ediviewpoint/erp-taller-mecanico-bolivia) |
+| **01** | **⚖️ LexBolivia** | Expedientes en tablero, plazos con feriados de Bolivia, firma con código y horas por facturar | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/lexbolivia) | [Repo](https://github.com/ediviewpoint/erp-abogados-bolivia) |
+| **02** | **🏋️ AndeFit** | Ingreso con QR y aforo, renovaciones, horario de clases con lista de espera y horas pico | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/andefit) | [Repo](https://github.com/ediviewpoint/erp-gimnasio-bolivia) |
+| **03** | **🍽️ Sabor360** | Pedidos, pantalla de cocina, mesas, compras y mermas por receta y ganancia por plato | [**▶ Abrir POS**](https://edikun-portfolio.cloud.run/demo/sabor360) | [Repo](https://github.com/ediviewpoint/erp-restaurante-bolivia) |
+| **04** | **🏢 UrbanCore** | Venta, alquiler y anticrético, ofertas en tablero, visitas, cuota de crédito y precios por zona | [**▶ Abrir CRM**](https://edikun-portfolio.cloud.run/demo/urbancore) | [Repo](https://github.com/ediviewpoint/crm-inmobiliaria-bolivia) |
+| **05** | **✨ AuraMed** | Agenda con lista de espera, historia clínica con mapa del rostro, paquetes de sesiones e insumos por lote | [**▶ Abrir EHR**](https://edikun-portfolio.cloud.run/demo/auramed) | [Repo](https://github.com/ediviewpoint/erp-clinica-estetica-bolivia) |
+| **06** | **🦷 DentaBol** | Odontograma de 32 piezas, agenda por sillón, planes en cuotas y trabajos de laboratorio | [**▶ Abrir PMS**](https://edikun-portfolio.cloud.run/demo/dentabol) | [Repo](https://github.com/ediviewpoint/erp-clinica-dental-bolivia) |
+| **07** | **🔧 TorqueBol** | Órdenes en tablero, presupuestos en Bs y dólares con aprobación parcial y recepción con mapa de golpes | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/torquebol) | [Repo](https://github.com/ediviewpoint/erp-taller-mecanico-bolivia) |
 
-> Son proyectos de demostración con datos ficticios. WhatsApp, cobros QR y facturas del SIAT están simulados.
+**Panel administrativo en los siete:** caja diaria con cierre por billetes y monedas, ventas con recibo y anulación, gastos y ganancia del mes, registros que se crean y editan con permisos por perfil, equipo, mensajes y búsqueda general.
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-clinica-dental-bolivia/main/docs/screenshots/till.webp" alt="Cierre de caja por billetes y monedas"><br><sub>Cierre de caja por billetes y monedas</sub></td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/ediviewpoint/crm-inmobiliaria-bolivia/main/docs/screenshots/expenses.webp" alt="Gastos y ganancia del mes"><br><sub>Gastos y ganancia del mes</sub></td>
+</tr>
+</table>
+
+> Son proyectos de demostración con datos ficticios. WhatsApp, cobros QR y facturas del SIAT están simulados. El panel completo está en cada repositorio; las demos en línea son una versión reducida.
 
 <br/>
 
