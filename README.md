@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://edikun-portfolio.cloud.run">
+<a href="https://ediviewpoint.github.io">
   <img src="assets/hero-banner.svg" alt="ediviewpoint — Desarrollo de Software a Medida y 7 Sistemas ERP + IA en Bolivia" width="100%" />
 </a>
 
@@ -16,8 +16,8 @@
   Desarrollo de plataformas empresariales, POS/KDS en tiempo real, historias clínicas, facturación SIAT/QR Simple y automatizaciones con WhatsApp y Voz IA desde Santa Cruz de la Sierra para toda Bolivia.
 </p>
 
-[![Portafolio Interactivo](https://img.shields.io/badge/▶_PORTAFOLIO_EN_VIVO-7_ERPs_Multi--Módulo-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://edikun-portfolio.cloud.run)
-[![Cotizador Bolivia](https://img.shields.io/badge/Cotizador_Bs./$us-Estimar_Proyecto-1d4ed8?style=for-the-badge&logo=calculator&logoColor=white)](https://edikun-portfolio.cloud.run/#simulador-roi)
+[![Portafolio Interactivo](https://img.shields.io/badge/▶_PORTAFOLIO_EN_VIVO-7_ERPs_Multi--Módulo-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ediviewpoint.github.io)
+[![Cotizador Bolivia](https://img.shields.io/badge/Cotizador_Bs./$us-Estimar_Proyecto-1d4ed8?style=for-the-badge&logo=calculator&logoColor=white)](https://ediviewpoint.github.io/#simulador-roi)
 [![Correo](https://img.shields.io/badge/ediluismerlosgutierrez%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ediluismerlosgutierrez@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%40ediviewpoint-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ediviewpoint?tab=repositories)
 
@@ -28,7 +28,7 @@
 ## Sobre mí &amp; Enfoque de Ingeniería (Bolivia)
 
 - **Perfil:** Estudiante de **Ingeniería de Sistemas en UDABOL** (Santa Cruz de la Sierra, Bolivia), especializado en desarrollo **Full-Stack + Automatización con IA + Ciberseguridad**.
-- **Filosofía:** **Cero prototipos vacíos** — en **[mi portafolio en línea](https://edikun-portfolio.cloud.run)** puedes entrar a **7 sistemas ERP/CRM completos (35 módulos operativos)** con datos bolivianos precargados, motor bimonetario (`Bs.` / `$us`), facturación **SIAT/SIN**, pagos **QR Simple** y flujos IA sin necesidad de registro previo.
+- **Filosofía:** **Cero prototipos vacíos** — en **[mi portafolio en línea](https://ediviewpoint.github.io)** puedes entrar a **7 sistemas ERP/CRM completos (35 módulos operativos)** con datos bolivianos precargados, motor bimonetario (`Bs.` / `$us`), facturación **SIAT/SIN**, pagos **QR Simple** y flujos IA sin necesidad de registro previo.
 - **Cobertura:** Base en **Santa Cruz de la Sierra** con trabajo remoto para **La Paz, Cochabamba, Tarija, Sucre** y equipos en toda Latinoamérica.
 
 ---
@@ -37,13 +37,13 @@
 
 | # | Sistema | Módulos Operativos &amp; Enfoque Bolivia | Demo en Vivo | Código |
 | :-: | :--- | :--- | :---: | :---: |
-| **01** | **⚖️ LexBolivia** | Expedientes en tablero, plazos con feriados de Bolivia, firma con código y horas por facturar | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/lexbolivia) | [Repo](https://github.com/ediviewpoint/erp-abogados-bolivia) |
-| **02** | **🏋️ AndeFit** | Ingreso con QR y aforo, renovaciones, horario de clases con lista de espera y horas pico | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/andefit) | [Repo](https://github.com/ediviewpoint/erp-gimnasio-bolivia) |
-| **03** | **🍽️ Sabor360** | Pedidos, pantalla de cocina, mesas, compras y mermas por receta y ganancia por plato | [**▶ Abrir POS**](https://edikun-portfolio.cloud.run/demo/sabor360) | [Repo](https://github.com/ediviewpoint/erp-restaurante-bolivia) |
-| **04** | **🏢 UrbanCore** | Venta, alquiler y anticrético, ofertas en tablero, visitas, cuota de crédito y precios por zona | [**▶ Abrir CRM**](https://edikun-portfolio.cloud.run/demo/urbancore) | [Repo](https://github.com/ediviewpoint/crm-inmobiliaria-bolivia) |
-| **05** | **✨ AuraMed** | Agenda con lista de espera, historia clínica con mapa del rostro, paquetes de sesiones e insumos por lote | [**▶ Abrir EHR**](https://edikun-portfolio.cloud.run/demo/auramed) | [Repo](https://github.com/ediviewpoint/erp-clinica-estetica-bolivia) |
-| **06** | **🦷 DentaBol** | Odontograma de 32 piezas, agenda por sillón, planes en cuotas y trabajos de laboratorio | [**▶ Abrir PMS**](https://edikun-portfolio.cloud.run/demo/dentabol) | [Repo](https://github.com/ediviewpoint/erp-clinica-dental-bolivia) |
-| **07** | **🔧 TorqueBol** | Órdenes en tablero, presupuestos en Bs y dólares con aprobación parcial y recepción con mapa de golpes | [**▶ Abrir ERP**](https://edikun-portfolio.cloud.run/demo/torquebol) | [Repo](https://github.com/ediviewpoint/erp-taller-mecanico-bolivia) |
+| **01** | **⚖️ LexBolivia** | Expedientes en tablero, plazos con feriados de Bolivia, firma con código y horas por facturar | [**▶ Abrir ERP**](https://ediviewpoint.github.io/demo/lexbolivia) | [Repo](https://github.com/ediviewpoint/erp-abogados-bolivia) |
+| **02** | **🏋️ AndeFit** | Ingreso con QR y aforo, renovaciones, horario de clases con lista de espera y horas pico | [**▶ Abrir ERP**](https://ediviewpoint.github.io/demo/andefit) | [Repo](https://github.com/ediviewpoint/erp-gimnasio-bolivia) |
+| **03** | **🍽️ Sabor360** | Pedidos, pantalla de cocina, mesas, compras y mermas por receta y ganancia por plato | [**▶ Abrir POS**](https://ediviewpoint.github.io/demo/sabor360) | [Repo](https://github.com/ediviewpoint/erp-restaurante-bolivia) |
+| **04** | **🏢 UrbanCore** | Venta, alquiler y anticrético, ofertas en tablero, visitas, cuota de crédito y precios por zona | [**▶ Abrir CRM**](https://ediviewpoint.github.io/demo/urbancore) | [Repo](https://github.com/ediviewpoint/crm-inmobiliaria-bolivia) |
+| **05** | **✨ AuraMed** | Agenda con lista de espera, historia clínica con mapa del rostro, paquetes de sesiones e insumos por lote | [**▶ Abrir EHR**](https://ediviewpoint.github.io/demo/auramed) | [Repo](https://github.com/ediviewpoint/erp-clinica-estetica-bolivia) |
+| **06** | **🦷 DentaBol** | Odontograma de 32 piezas, agenda por sillón, planes en cuotas y trabajos de laboratorio | [**▶ Abrir PMS**](https://ediviewpoint.github.io/demo/dentabol) | [Repo](https://github.com/ediviewpoint/erp-clinica-dental-bolivia) |
+| **07** | **🔧 TorqueBol** | Órdenes en tablero, presupuestos en Bs y dólares con aprobación parcial y recepción con mapa de golpes | [**▶ Abrir ERP**](https://ediviewpoint.github.io/demo/torquebol) | [Repo](https://github.com/ediviewpoint/erp-taller-mecanico-bolivia) |
 
 **Panel administrativo en los siete:** caja diaria con cierre por billetes y monedas, ventas con recibo y anulación, gastos y ganancia del mes, registros que se crean y editan con permisos por perfil, equipo, mensajes y búsqueda general.
 
@@ -62,15 +62,15 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ediviewpoint/erp-abogados-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-abogados-bolivia/main/docs/screenshots/deadlines.webp" alt="LexBolivia ERP Jurídico"></a><br>
-<b>⚖️ LexBolivia</b> · <a href="https://edikun-portfolio.cloud.run/demo/lexbolivia"><b>▶ Abrir en vivo</b></a>
+<b>⚖️ LexBolivia</b> · <a href="https://ediviewpoint.github.io/demo/lexbolivia"><b>▶ Abrir en vivo</b></a>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ediviewpoint/erp-gimnasio-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-gimnasio-bolivia/main/docs/screenshots/checkin.webp" alt="AndeFit Gym OS"></a><br>
-<b>🏋️ AndeFit</b> · <a href="https://edikun-portfolio.cloud.run/demo/andefit"><b>▶ Abrir en vivo</b></a>
+<b>🏋️ AndeFit</b> · <a href="https://ediviewpoint.github.io/demo/andefit"><b>▶ Abrir en vivo</b></a>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ediviewpoint/erp-restaurante-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-restaurante-bolivia/main/docs/screenshots/pos.webp" alt="Sabor360 POS KDS"></a><br>
-<b>🍽️ Sabor360</b> · <a href="https://edikun-portfolio.cloud.run/demo/sabor360"><b>▶ Abrir en vivo</b></a>
+<b>🍽️ Sabor360</b> · <a href="https://ediviewpoint.github.io/demo/sabor360"><b>▶ Abrir en vivo</b></a>
 </td>
 </tr>
 </table>
@@ -79,21 +79,21 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/ediviewpoint/crm-inmobiliaria-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/crm-inmobiliaria-bolivia/main/docs/screenshots/mls.webp" alt="UrbanCore MLS"></a><br>
-<b>🏢 UrbanCore</b> · <a href="https://edikun-portfolio.cloud.run/demo/urbancore"><b>▶ Abrir en vivo</b></a>
+<b>🏢 UrbanCore</b> · <a href="https://ediviewpoint.github.io/demo/urbancore"><b>▶ Abrir en vivo</b></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ediviewpoint/erp-clinica-estetica-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-clinica-estetica-bolivia/main/docs/screenshots/ehr.webp" alt="AuraMed EHR"></a><br>
-<b>✨ AuraMed</b> · <a href="https://edikun-portfolio.cloud.run/demo/auramed"><b>▶ Abrir en vivo</b></a>
+<b>✨ AuraMed</b> · <a href="https://ediviewpoint.github.io/demo/auramed"><b>▶ Abrir en vivo</b></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/ediviewpoint/erp-clinica-dental-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-clinica-dental-bolivia/main/docs/screenshots/odontogram.webp" alt="DentaBol PMS"></a><br>
-<b>🦷 DentaBol</b> · <a href="https://edikun-portfolio.cloud.run/demo/dentabol"><b>▶ Abrir en vivo</b></a>
+<b>🦷 DentaBol</b> · <a href="https://ediviewpoint.github.io/demo/dentabol"><b>▶ Abrir en vivo</b></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ediviewpoint/erp-taller-mecanico-bolivia"><img src="https://raw.githubusercontent.com/ediviewpoint/erp-taller-mecanico-bolivia/main/docs/screenshots/workorders.webp" alt="TorqueBol AutoShop"></a><br>
-<b>🔧 TorqueBol</b> · <a href="https://edikun-portfolio.cloud.run/demo/torquebol"><b>▶ Abrir en vivo</b></a>
+<b>🔧 TorqueBol</b> · <a href="https://ediviewpoint.github.io/demo/torquebol"><b>▶ Abrir en vivo</b></a>
 </td>
 </tr>
 </table>
@@ -151,7 +151,7 @@
 
 ## Contacto
 
-- **Portafolio Interactivo (7 ERPs en Vivo):** [Abrir portafolio](https://edikun-portfolio.cloud.run)
-- **Cotizador de Software en Bolivia (`Bs.` / `$us`):** [Abrir cotizador](https://edikun-portfolio.cloud.run/#cotizador)
+- **Portafolio Interactivo (7 ERPs en Vivo):** [Abrir portafolio](https://ediviewpoint.github.io)
+- **Cotizador de Software en Bolivia (`Bs.` / `$us`):** [Abrir cotizador](https://ediviewpoint.github.io/#simulador-roi)
 - **Correo directo:** [ediluismerlosgutierrez@gmail.com](mailto:ediluismerlosgutierrez@gmail.com)
 - **Ubicación:** Santa Cruz de la Sierra, Bolivia (Trabajo remoto nacional e internacional)
