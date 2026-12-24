@@ -13,43 +13,43 @@ Estudio **Ingeniería de Sistemas en la UDABOL**, en Santa Cruz de la Sierra, y 
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/lexbolivia/dashboard"><img src="assets/sistemas/lexbolivia.webp" alt="LexBolivia, abrir el sistema" width="100%"></a>
 <p>Calcula plazos con los feriados de Bolivia, ordena los expedientes y muestra las horas trabajadas que nadie cobró.</p>
-<p><a href="https://ediviewpoint.github.io/lexbolivia/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/lexbolivia/">Soy cliente</a> · <a href="https://github.com/ediviewpoint/erp-abogados-bolivia">Código</a></p>
+<p><a href="https://ediviewpoint.github.io/lexbolivia/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/lexbolivia/">Soy cliente</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/andefit/dashboard"><img src="assets/sistemas/andefit.webp" alt="AndeFit, abrir el sistema" width="100%"></a>
 <p>Ingreso con carnet QR, clases con lista de espera, renovaciones y las horas en que el gimnasio se llena.</p>
-<p><a href="https://ediviewpoint.github.io/andefit/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/andefit/">Soy cliente</a> · <a href="https://github.com/ediviewpoint/erp-gimnasio-bolivia">Código</a></p>
+<p><a href="https://ediviewpoint.github.io/andefit/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/andefit/">Soy cliente</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/sabor360/dashboard"><img src="assets/sistemas/sabor360.webp" alt="Sabor360, abrir el sistema" width="100%"></a>
 <p>Pedidos por mesa, pantalla de cocina, inventario que se descuenta por receta y ganancia de cada plato.</p>
-<p><a href="https://ediviewpoint.github.io/sabor360/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/sabor360/">Soy cliente</a> · <a href="https://github.com/ediviewpoint/erp-restaurante-bolivia">Código</a></p>
+<p><a href="https://ediviewpoint.github.io/sabor360/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/sabor360/">Soy cliente</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/urbancore/dashboard"><img src="assets/sistemas/urbancore.webp" alt="UrbanCore, abrir el sistema" width="100%"></a>
 <p>Venta, alquiler y anticrético, visitas, ofertas en un tablero y cuánto se pagaría al mes por un crédito.</p>
-<p><a href="https://ediviewpoint.github.io/urbancore/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/urbancore/">Soy cliente</a> · <a href="https://github.com/ediviewpoint/crm-inmobiliaria-bolivia">Código</a></p>
+<p><a href="https://ediviewpoint.github.io/urbancore/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/urbancore/">Soy cliente</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/auramed/dashboard"><img src="assets/sistemas/auramed.webp" alt="AuraMed, abrir el sistema" width="100%"></a>
 <p>Agenda por especialista, cabina y equipo, historia clínica con mapa del rostro y paquetes de sesiones.</p>
-<p><a href="https://ediviewpoint.github.io/auramed/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/auramed/">Soy cliente</a> · <a href="https://github.com/ediviewpoint/erp-clinica-estetica-bolivia">Código</a></p>
+<p><a href="https://ediviewpoint.github.io/auramed/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/auramed/">Soy cliente</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/dentabol/dashboard"><img src="assets/sistemas/dentabol.webp" alt="DentaBol, abrir el sistema" width="100%"></a>
 <p>Odontograma de 32 piezas, agenda por sillón, planes en cuotas y trabajos de laboratorio.</p>
-<p><a href="https://ediviewpoint.github.io/dentabol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/dentabol/">Soy cliente</a> · <a href="https://github.com/ediviewpoint/erp-clinica-dental-bolivia">Código</a></p>
+<p><a href="https://ediviewpoint.github.io/dentabol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/dentabol/">Soy cliente</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/torquebol/dashboard"><img src="assets/sistemas/torquebol.webp" alt="TorqueBol, abrir el sistema" width="100%"></a>
 <p>Recepción con fotos, presupuestos en Bs y dólares que se aprueban por partes y órdenes en un tablero.</p>
-<p><a href="https://ediviewpoint.github.io/torquebol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/torquebol/">Soy cliente</a> · <a href="https://github.com/ediviewpoint/erp-taller-mecanico-bolivia">Código</a></p>
+<p><a href="https://ediviewpoint.github.io/torquebol/dashboard"><b>Soy el dueño</b></a> · <a href="https://ediviewpoint.github.io/torquebol/">Soy cliente</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ediviewpoint.github.io/chaskibol/dashboard"><img src="assets/sistemas/chaskibol.webp" alt="ChaskiBol, abrir el sistema" width="100%"></a>
@@ -86,6 +86,8 @@ Son **167** pantallas y **783** pruebas automáticas.
 - **Calidad:** pruebas con Pytest y revisión automática en GitHub Actions.
 
 **Las demos no usan servidor.** El mismo código de cada API corre dentro del navegador de quien la visita, con Python compilado a WebAssembly ([Pyodide](https://pyodide.org)) y una base de datos propia. Por eso cada persona prueba con sus propios datos y nadie ve los de otra.
+
+El código de los diez es privado. Si quieres verlo, [escríbeme](mailto:ediluismerlosgutierrez@gmail.com).
 
 ## Otros proyectos
 
