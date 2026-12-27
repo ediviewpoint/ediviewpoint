@@ -4,7 +4,7 @@
 
 Hago sistemas web de principio a fin: lo que ve el cliente, lo que usa el dueño y todo lo que pasa en medio. Estudio Ingeniería de Sistemas en Santa Cruz de la Sierra y **busco mi primera pasantía o mi primer trabajo en desarrollo de software**, aquí o a distancia.
 
-<a href="https://ediviewpoint.github.io"><img src="assets/boton-portafolio.webp" alt="Ver mi portafolio" height="46"></a> <a href="mailto:ediluismerlosgutierrez@gmail.com"><img src="assets/boton-correo.webp" alt="Escríbeme un correo" height="46"></a>
+<a href="https://ediviewpoint.github.io"><img src="assets/laminas/boton-portafolio.svg" alt="Ver mi portafolio" height="52"></a> <a href="mailto:ediluismerlosgutierrez@gmail.com"><img src="assets/laminas/boton-correo.svg" alt="Escríbeme un correo" height="52"></a>
 
 ## Así funciona cualquiera de los diez
 
