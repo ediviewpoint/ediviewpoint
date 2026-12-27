@@ -14,7 +14,7 @@ Hago sistemas web de principio a fin: lo que ve el cliente, lo que usa el dueño
 
 Cada dibujo empieza con una pregunta de todos los días y la responde con las pantallas reales. Tócalo para ver el video, con voz.
 
-<a href="https://ediviewpoint.github.io/#ver-lexbolivia"><img align="left" src="assets/sistemas/lexbolivia.svg" alt="«¿Qué día vence mi plazo?» El cliente: pone la fecha y sabe el día. El dueño: su semana y sus cobros. Ver el video de LexBolivia." width="400"></a>
+<a href="https://ediviewpoint.github.io/#ver-lexbolivia"><img align="left" src="assets/sistemas/lexbolivia.svg" alt="«¿Qué día vence mi plazo?» El cliente: pone la fecha y sabe el día. La dueña: su semana y sus cobros. Ver el video de LexBolivia." width="400"></a>
 
 ### LexBolivia, para estudios jurídicos
 
@@ -24,11 +24,11 @@ El cliente pone la fecha en que lo notificaron y sabe qué día vence su plazo, 
 ✓ Firma documentos con un código de un solo uso<br>
 ✓ Avisa si la otra parte ya es cliente
 
-**[Ver video](https://ediviewpoint.github.io/#ver-lexbolivia)** (1:42) · [Soy el dueño](https://ediviewpoint.github.io/lexbolivia/dashboard) · [Soy cliente](https://ediviewpoint.github.io/lexbolivia/)
+**[Ver video](https://ediviewpoint.github.io/#ver-lexbolivia)** (1:42) · [Soy la dueña](https://ediviewpoint.github.io/lexbolivia/dashboard) · [Soy cliente](https://ediviewpoint.github.io/lexbolivia/)
 
 <br clear="both">
 
-<a href="https://ediviewpoint.github.io/#ver-andefit"><img align="right" src="assets/sistemas/andefit.svg" alt="«¿Quién está por irse?» El cliente: reserva su clase en un toque. El dueño: quién vino y quién falta. Ver el video de AndeFit." width="400"></a>
+<a href="https://ediviewpoint.github.io/#ver-andefit"><img align="right" src="assets/sistemas/andefit.svg" alt="«¿Quién está por irse?» La clienta: reserva su clase en un toque. El dueño: quién vino y quién falta. Ver el video de AndeFit." width="400"></a>
 
 ### AndeFit, para gimnasios
 
@@ -56,7 +56,7 @@ El pedido pasa de la mesa a la cocina y descuenta los ingredientes de cada recet
 
 <br clear="both">
 
-<a href="https://ediviewpoint.github.io/#ver-urbancore"><img align="right" src="assets/sistemas/urbancore.svg" alt="«¿Qué casa puedo pagar?» El cliente: ve cuánto pagaría al mes. El dueño: su cartera, en el mapa. Ver el video de UrbanCore." width="400"></a>
+<a href="https://ediviewpoint.github.io/#ver-urbancore"><img align="right" src="assets/sistemas/urbancore.svg" alt="«¿Qué casa puedo pagar?» La clienta: ve cuánto pagaría al mes. El dueño: su cartera, en el mapa. Ver el video de UrbanCore." width="400"></a>
 
 ### UrbanCore, para inmobiliarias
 
@@ -70,7 +70,7 @@ Quien busca casa ve cuánto pagaría al mes antes de visitarla. La inmobiliaria 
 
 <br clear="both">
 
-<a href="https://ediviewpoint.github.io/#ver-auramed"><img align="left" src="assets/sistemas/auramed.svg" alt="«Cancelaron una cita. ¿Y ahora?» El cliente: toca la zona que le preocupa. El dueño: el hueco se llena solo. Ver el video de AuraMed." width="400"></a>
+<a href="https://ediviewpoint.github.io/#ver-auramed"><img align="left" src="assets/sistemas/auramed.svg" alt="«Cancelaron una cita. ¿Y ahora?» La clienta: toca la zona que le preocupa. La dueña: el hueco se llena solo. Ver el video de AuraMed." width="400"></a>
 
 ### AuraMed, para clínicas estéticas
 
@@ -80,11 +80,11 @@ El paciente toca en un dibujo la zona que le preocupa y reserva su cita. Si algu
 ✓ Tarjetas de regalo con saldo<br>
 ✓ Ninguna sesión se guarda sin consentimiento firmado
 
-**[Ver video](https://ediviewpoint.github.io/#ver-auramed)** (1:32) · [Soy el dueño](https://ediviewpoint.github.io/auramed/dashboard) · [Soy cliente](https://ediviewpoint.github.io/auramed/)
+**[Ver video](https://ediviewpoint.github.io/#ver-auramed)** (1:32) · [Soy la dueña](https://ediviewpoint.github.io/auramed/dashboard) · [Soy cliente](https://ediviewpoint.github.io/auramed/)
 
 <br clear="both">
 
-<a href="https://ediviewpoint.github.io/#ver-dentabol"><img align="right" src="assets/sistemas/dentabol.svg" alt="«¿Cuánto pagaría al mes?» El cliente: elige en cuántas cuotas. El dueño: cada sillón, en vivo. Ver el video de DentaBol." width="400"></a>
+<a href="https://ediviewpoint.github.io/#ver-dentabol"><img align="right" src="assets/sistemas/dentabol.svg" alt="«¿Cuánto pagaría al mes?» El cliente: elige en cuántas cuotas. La dueña: cada sillón, en vivo. Ver el video de DentaBol." width="400"></a>
 
 ### DentaBol, para clínicas dentales
 
@@ -94,11 +94,11 @@ El paciente elige en cuántas cuotas pagaría. El dentista marca cada pieza en e
 ✓ Insumos que se descuentan solos<br>
 ✓ Cobra cuota por cuota
 
-**[Ver video](https://ediviewpoint.github.io/#ver-dentabol)** (1:29) · [Soy el dueño](https://ediviewpoint.github.io/dentabol/dashboard) · [Soy cliente](https://ediviewpoint.github.io/dentabol/)
+**[Ver video](https://ediviewpoint.github.io/#ver-dentabol)** (1:29) · [Soy la dueña](https://ediviewpoint.github.io/dentabol/dashboard) · [Soy cliente](https://ediviewpoint.github.io/dentabol/)
 
 <br clear="both">
 
-<a href="https://ediviewpoint.github.io/#ver-torquebol"><img align="left" src="assets/sistemas/torquebol.svg" alt="«¿Ya está mi auto?» El cliente: lo mira con su placa. El dueño: cada auto, en su elevador. Ver el video de TorqueBol." width="400"></a>
+<a href="https://ediviewpoint.github.io/#ver-torquebol"><img align="left" src="assets/sistemas/torquebol.svg" alt="«¿Ya está mi auto?» La clienta: lo mira con su placa. El dueño: cada auto, en su elevador. Ver el video de TorqueBol." width="400"></a>
 
 ### TorqueBol, para talleres mecánicos
 
@@ -112,7 +112,7 @@ El cliente mira en qué va su auto con solo poner su placa, y aprueba únicament
 
 <br clear="both">
 
-<a href="https://ediviewpoint.github.io/#ver-chaskibol"><img align="right" src="assets/sistemas/chaskibol.svg" alt="«¿Dónde está mi paquete?» El cliente: lo sigue en el mapa. El dueño: carga, viaja y entrega. Ver el video de ChaskiBol." width="400"></a>
+<a href="https://ediviewpoint.github.io/#ver-chaskibol"><img align="right" src="assets/sistemas/chaskibol.svg" alt="«¿Dónde está mi paquete?» La clienta: lo sigue en el mapa. El dueño: carga, viaja y entrega. Ver el video de ChaskiBol." width="400"></a>
 
 ### ChaskiBol, para empresas de paquetería
 
@@ -126,7 +126,7 @@ El cliente sabe cuánto cuesta antes de ir y sigue su paquete en el mapa. La ofi
 
 <br clear="both">
 
-<a href="https://ediviewpoint.github.io/#ver-cuentaclara"><img align="left" src="assets/sistemas/cuentaclara.svg" alt="«¿Qué día vence mi IVA?» El cliente: toca el final de su NIT. El dueño: cada cliente, en su estante. Ver el video de CuentaClara." width="400"></a>
+<a href="https://ediviewpoint.github.io/#ver-cuentaclara"><img align="left" src="assets/sistemas/cuentaclara.svg" alt="«¿Qué día vence mi IVA?» La clienta: toca el final de su NIT. El dueño: cada cliente, en su estante. Ver el video de CuentaClara." width="400"></a>
 
 ### CuentaClara, para oficinas contables
 
@@ -185,3 +185,5 @@ El código de los diez es privado. Si quieres verlo, [escríbeme](mailto:ediluis
 ## ¿Hablamos?
 
 Escríbeme a **[ediluismerlosgutierrez@gmail.com](mailto:ediluismerlosgutierrez@gmail.com)** o entra a **[ediviewpoint.github.io](https://ediviewpoint.github.io)**. Estoy en Santa Cruz de la Sierra, Bolivia.
+
+<a href="https://ediviewpoint.github.io"><picture><source media="(max-width: 640px)" srcset="assets/laminas/gente-celular.svg"><img src="assets/laminas/gente-ancho.svg" alt="Las veinte personas de la calle, juntas: quienes atienden cada negocio y sus clientes." width="100%"></picture></a>
